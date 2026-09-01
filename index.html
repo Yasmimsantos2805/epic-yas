@@ -2,30 +2,23 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="jpg" href="./assets/img/Epic_The_Musical_Album_Cover.webp">
-    <link rel="stylesheet" href="./assets/style.css">
-    <title>Epic</title>
+    <title>Flashcards EPIC</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main>
-        <section id="container">
-            <!-- <article class="cartao">
-                <div class="cartao__conteudo">
-                    <h3>Programação</h3>
-                    <div class="cartao__conteudo__pergunta">
-                        <p>O que é JavaScript?</p>
-                    </div>
-                    <div class="cartao__conteudo__resposta">
-                        <p>O JavaScript é uma linguagem de programação</p>
-                    </div>
-                </div>
-            </article> -->
-        </section>
-    </main>
+    <!-- Botão para ativar a acessibilidade de voz [1] -->
+    <button id="botao-leitura">
+        <img class="som"  src="https://static.vecteezy.com/ti/vetor-gratis/p1/10311404-icone-teste-de-orelha-em-fundo-branco-onda-sonora-passando-atraves-de-ouvido-humano-simbolo-simbolo-plano-vetor.jpg " alt="Ícone de voz" id="icone-voz"> 
+        Ativar Leitura
+    </button>
+
+    <!-- Contêiner onde os cartões serão inseridos via JavaScript [1] -->
+    <main id="container"></main>
+
     <footer>
-        <p class>Desenvolvido por Yaasmim S. || Atualizado em: '14/08/2026</p>
+        <p>Projeto desenvolvido por Yasmim dos Santos</p>
     </footer>
+
     <script src="app.js"></script>
     <script src="perguntas.js"></script>
 </body>

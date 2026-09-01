@@ -1,12 +1,15 @@
+/* Importação das fontes Google Fonts [1] */
 @import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Playwrite+PL:wght@100..400&display=swap');
 
+/* Definição de variáveis de cores [1] */
 :root {
     --text-color: #ffffff;
     --card-front-color: #f1bbe1ee;
     --card-back-color: #de88e9;
 }
 
+/* Configurações do corpo da página [1] */
 body {
     background: url('./img/epic.img');
     background-repeat: no-repeat;
@@ -14,14 +17,16 @@ body {
     font-family: "Sour Gummy", sans-serif;
 }
 
+/* Layout do contêiner de cartões [1] */
 #container {
-    display: flex; 
+    display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     padding: 4rem;
     gap: 3rem;
 }
 
+/* Estilização individual do cartão [2] */
 .cartao {
     margin: 1rem 1rem;
     height: 20rem;
@@ -29,6 +34,7 @@ body {
     flex-basis: calc(33% - 6rem);
 }
 
+/* Estrutura interna do conteúdo do cartão [2] */
 .cartao__conteudo {
     background-color: var(--card-front-color);
     text-align: center;
@@ -39,6 +45,7 @@ body {
     transition: transform 300ms ease-in-out;
 }
 
+/* Estilo do título (categoria) nos cartões [2] */
 .cartao__conteudo h3 {
     color: var(--text-color);
     border: 2px solid var(--text-color);
@@ -51,6 +58,7 @@ body {
     backface-visibility: hidden;
 }
 
+/* Estilização dos textos (parágrafos) [3] */
 .cartao__conteudo p {
     margin-top: 1rem;
     padding: 2rem;
@@ -58,6 +66,7 @@ body {
     font-size: 1.4vw;
 }
 
+/* Cores específicas para pergunta e resposta [3] */
 .cartao__conteudo__pergunta p {
     color: var(--text-color);
     font-weight: 500;
@@ -68,11 +77,13 @@ body {
     font-weight: 700;
 }
 
+/* Efeito de virar o cartão quando ativo [3] */
 .cartao.active .cartao__conteudo {
     transform: rotateY(180deg);
 }
 
-.cartao__conteudo__pergunta,
+/* Configurações de face dos cartões (frente e verso) [3] */
+.cartao__conteudo__pergunta, 
 .cartao__conteudo__resposta {
     backface-visibility: hidden;
     position: absolute;
@@ -81,6 +92,12 @@ body {
     box-sizing: border-box;
 }
 
+.som{
+    length: 3%;
+    width: 3%;
+}
+
+/* Estilo específico do verso do cartão (resposta) [3] */
 .cartao__conteudo__resposta {
     transform: rotateY(180deg);
     background-color: rgba(255, 255, 255, 0.692);
@@ -88,6 +105,7 @@ body {
     border-radius: 1rem;
 }
 
+/* Estilização do rodapé [4] */
 footer {
     background-color: black;
     color: white;
@@ -101,35 +119,4 @@ footer p {
     text-align: center;
     font-size: 1rem;
     margin-top: 0.8rem;
-}
-
-@media (max-width: 560px) {
-    
-    body {
-        background: url('./img/fundo_mobile.jpg');
-        background-size: contain;
-        background-repeat: repeat;
-        font-family: "Playwrite PL", cursive;
-    }
-
-    .cartao {
-        flex: 1 0 calc(100% - 1rem)
-    }
-
-    .cartao__conteudo h3 {
-        font-size: 3vw;
-    }
-
-    .cartao__conteudo p {
-        font-size: 3.8vw;
-    }
-
-    footer p {
-        font-size: 2vw;
-        margin-top: 0.8vw;
-    }
-
-    footer {
-        height: 1.5rem;
-    }
 }
